@@ -1,4 +1,4 @@
-Welcome to the Business Integrations wiki for the fork of the Devworx.CodePrettify repo.
+Welcome to the **Business Integrations** wiki for the fork of the Devworx.CodePrettify repo.
 
 Our customisations for this repo are included in the BI\public branch.
 
@@ -8,4 +8,5 @@ This project was built using an OrchardCMS 1.10.2 scaffold.
 
 We also apply our own ReSharper code-tidy process to rationalise code styles and formatting.
 
-Public release 1 only contains minor changes to some css files where some invalid hex was being used, and ReSharper complained about invalid/redundant styles etc.
+## Public Releases:
+1. Contains minor changes to some .css files where some invalid hex was being used, and ReSharper complained about invalid/redundant styles etc.
