@@ -9,4 +9,4 @@ This project was built using an OrchardCMS 1.10.2 scaffold.
 We also apply our own ReSharper code-tidy process to rationalise code styles and formatting.
 
 ## Public Releases:
-1. Contains minor changes to some .css files where some invalid hex was being used, and ReSharper complained about invalid/redundant styles etc.
+1) Contains minor changes to some .css files where some invalid hex was being used, and ReSharper complained about invalid/redundant styles etc.
